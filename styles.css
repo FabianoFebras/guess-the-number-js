@@ -1,0 +1,92 @@
+* {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  vertical-align: baseline;
+  background-color: #f9dfdf;
+}
+header {
+  text-align: center;
+}
+
+h1 {
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  border-bottom: 2px solid black;
+  background-color: #fd7979;
+  margin-bottom: 1.5rem;
+}
+
+p,
+h2 {
+  font-family: sans-serif;
+}
+
+#explanation {
+  padding: 0.5%;
+  font-size: 1.6rem;
+  margin-bottom: 1%;
+  text-decoration: underline;
+}
+
+article {
+  text-align: center;
+}
+
+div {
+  font-size: 1.7rem;
+  padding: 1%;
+}
+button {
+  background-color: #fd7979;
+  color: black;
+  border-radius: 10%;
+  font-size: 1.3rem;
+  font-weight: bold;
+  padding: 0.5%;
+  border: 1px solid black;
+}
+
+button:hover {
+  color: white;
+  border: 2px solid black;
+}
+
+input {
+  margin: 1%;
+  font-size: 1.8rem;
+  border: 3px solid black;
+  border-radius: 8%;
+}
+
+#messages {
+  font-size: 1rem;
+  border-bottom: 3px dashed black;
+  border-top: 3px dashed black;
+  padding-right: 18%;
+}
+
+#messages p {
+  font-family: "BBH Bartle", sans-serif;
+  margin-bottom: 1%;
+}
+
+form {
+  text-align: center;
+  margin: 1%;
+}
+
+label {
+  font-weight: bold;
+  font-size: 1.9rem;
+}
+
+footer {
+  position: relative;
+  bottom: 0;
+  left: 0;
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: bold;
+}

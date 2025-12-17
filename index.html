@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Guess the Number</h1>
+    </header>
+    <main>
+        <article>
+            <p id="explanation"> ➔ I'll think of a number between 1 and 100, and you have to guess what number it is.
+                I'll tell you if the number you typed
+                is greater or lower than my number. You have 8 chances. Good luck! </p>
+            <div>
+                <label for="user-guess">Guess a Number:</label>
+                <input type="number" id="user-guess" max="100" min="1">
+                <button onclick="guess()" type="button" id="guess-btn">Guess</button>
+            </div>
+        </article>
+
+        <article id="messages">
+            <p id="hints">Try a number</p>
+            <p id="remaining"></p>
+        </article>
+        <form action="index.html">
+            <button onclick="">Restart Game</button>
+        </form>
+
+    </main>
+
+    <footer id="footer">&copy; Fabiano </footer>
+
+</body>
+
+<script src="app.js"></script>
+
+</html>
